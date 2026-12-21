@@ -1,0 +1,8 @@
+build/
+build-*/
+tmp/
+downloads/
+sstate-cache/
+*.wic
+*.wic.bz2
+*.log
