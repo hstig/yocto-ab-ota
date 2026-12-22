@@ -30,7 +30,7 @@ To be added once milestone 1 is done.
  
 ## Roadmap
  
-- [ ] Milestone 0: Set up the Yocto build host, build and boot a minimal image (QEMU first)
+- [X] Milestone 0: Set up the Yocto build host, build and boot a minimal image (QEMU first)
 - [ ] Milestone 1: Boot the image on the real board
 - [ ] Milestone 2: Partition layout and bootloader setup for A/B slots
 - [ ] Milestone 3: OTA framework integrated, first update installed from bundle
